@@ -3,6 +3,9 @@ image:
   tag: latest
   pullPolicy: Always
 
+imagePullSecrets:
+  - name: ghcr-secret
+
 ingress:
   enabled: true
   className: internal-nginx
